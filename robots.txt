@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gleamwizardtackle.github.io/rdr2-save-manager/sitemap.xml

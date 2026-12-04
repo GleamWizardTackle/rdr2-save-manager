@@ -1,0 +1,15 @@
+red-dead-redemption-2
+rdr2
+save-manager
+save-backup
+save-slots
+automatic-snapshots
+progress-viewer
+restore-points
+save-comparison
+windows-tool
+single-player
+story-mode
+rockstar-games
+campaign-tracker
+field-journal
