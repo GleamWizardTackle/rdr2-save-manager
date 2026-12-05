@@ -3,14 +3,14 @@
 <p><strong>Desktop app around Red Dead Redemption 2 Save Manager & Backup Tool</strong></p>
 <p>Snapshot, compare and restore every Red Dead Redemption 2 save from one field journal.</p>
 
-<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/#download"><img src="https://img.shields.io/badge/get-the%20build-898849?style=flat-square" alt="Get the build"></a>
-<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/"><img src="https://img.shields.io/badge/landing-page-898849?style=flat-square" alt="Landing page"></a>
-<img src="https://img.shields.io/badge/version-1.0.0-898849?style=flat-square" alt="Version 1.0.0">
-<img src="https://img.shields.io/badge/license-MIT-898849?style=flat-square" alt="MIT license">
+<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/#download"><img src="https://img.shields.io/badge/get-the%20build-686539?style=flat-square" alt="Get the build"></a>
+<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/"><img src="https://img.shields.io/badge/landing-page-686539?style=flat-square" alt="Landing page"></a>
+<img src="https://img.shields.io/badge/version-1.0.0-686539?style=flat-square" alt="Version 1.0.0">
+<img src="https://img.shields.io/badge/license-MIT-686539?style=flat-square" alt="MIT license">
 </div>
 
 <div align="center">
-<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/"><img src="assets/hero.svg" alt="RDR2 Save Manager panel preview" width="920"></a>
+<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/"><img src="assets/hero.svg" alt="RDR2 Save Manager preview banner" width="920"></a>
 </div>
 
 ## What this does
@@ -39,34 +39,24 @@ That is the whole flow - no second launcher, no background agent, no follow-up d
 ## Short answers
 
 <details>
-<summary>Does the manager work with Red Dead Redemption 2 on Steam and Rockstar launchers?</summary>
+<summary>Which RDR2 Save version does this work with?</summary>
 
-Yes. You point the manager at the save folder once, and it works the same for Steam, Epic and Rockstar copies of Red Dead Redemption 2. The folder path is the only setting that differs.
+The panel is not wired into the RDR2 Save binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Will automatic snapshots run while I am playing?</summary>
+<summary>Will RDR2 Save online protection notice RDR2 Save Manager?</summary>
 
-Yes. The timer runs in the background and writes a fresh snapshot at the interval you choose. The game does not need to be closed, and the snapshot finishes in a moment.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits RDR2 Save files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Can I keep separate saves for a high-honor and a low-honor run?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Named slots exist for exactly that. Each slot holds one campaign, and the manager never merges two slots together. Switch between them whenever you like. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Everything lives in a data folder next to RDR2 Save Manager itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>What does the progress viewer read from a save?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-It reads chapter, money, honor, total play time and the last mission name. Those values appear on the journal page next to the save, and they update each time a new snapshot is written.
-</details>
-<details>
-<summary>How does save comparison show the differences?</summary>
-
-Two entries open side by side with their numbers aligned in the same rows. Changed values are marked, so money, honor and mission count differences are easy to spot before you restore.
-</details>
-<details>
-<summary>Can I undo a restore if I pick the wrong entry?</summary>
-
-Yes. The manager keeps the replaced entry on the shelf before writing the new one. You can push that older entry back into the live folder at any time. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Why it stays small
