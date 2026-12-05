@@ -1,21 +1,17 @@
 <div align="center">
 <h1>RDR2 Save Manager</h1>
-<p><strong>Single-player utility for Red Dead Redemption 2 Save Manager & Backup Tool</strong></p>
+<p><strong>Desktop app around Red Dead Redemption 2 Save Manager & Backup Tool</strong></p>
 <p>Snapshot, compare and restore every Red Dead Redemption 2 save from one field journal.</p>
 
-<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/#download"><img src="https://img.shields.io/badge/get-the%20build-bcbe63?style=flat-square" alt="Get the build"></a>
-<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/"><img src="https://img.shields.io/badge/landing-page-bcbe63?style=flat-square" alt="Landing page"></a>
-<img src="https://img.shields.io/badge/version-1.0.0-bcbe63?style=flat-square" alt="Version 1.0.0">
-<img src="https://img.shields.io/badge/license-MIT-bcbe63?style=flat-square" alt="MIT license">
+<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/#download"><img src="https://img.shields.io/badge/get-the%20build-898849?style=flat-square" alt="Get the build"></a>
+<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/"><img src="https://img.shields.io/badge/landing-page-898849?style=flat-square" alt="Landing page"></a>
+<img src="https://img.shields.io/badge/version-1.0.0-898849?style=flat-square" alt="Version 1.0.0">
+<img src="https://img.shields.io/badge/license-MIT-898849?style=flat-square" alt="MIT license">
 </div>
 
-## What it avoids
-
-Utilities around games tend to grow services, launchers and login walls. This one keeps a single executable panel and documents exactly what it touches.
-
-- **Reversible.** Any change can be undone before the next launch.
-- **Offline first.** Settings live next to the app; nothing is uploaded.
-- **Local data.** Entries never leave the machine.
+<div align="center">
+<a href="https://gleamwizardtackle.github.io/rdr2-save-manager/"><img src="assets/hero.svg" alt="RDR2 Save Manager panel preview" width="920"></a>
+</div>
 
 ## What this does
 
@@ -32,40 +28,15 @@ The scope of RDR2 Save Manager is deliberately narrow: **Red Dead Redemption 2 S
 | **Restore points** | Pick any snapshot and push it back into the live save folder. The manager keeps the replaced entry on the shelf as a safety line. |
 | **Save comparison** | Two journal pages sit side by side with their numbers aligned. Differences in money, honor and mission count stand out at a glance. |
 
-## From archive to panel
+## Setup
 
 1. **Open the journal.** Launch the manager and point it at the Red Dead Redemption 2 save folder on your Windows drive. The first page appears once the folder is read.
 2. **Write a snapshot.** Press the snapshot button and give the entry a short name. Automatic snapshots then continue on the timer you chose.
 3. **Compare and restore.** Open two pages to compare progress, then select the entry you want back. The restore point writes it into the live folder.
 
-That is the full loop. Preferences persist between sessions and nothing has to stay open while you play.
+That is the whole flow - no second launcher, no background agent, no follow-up download.
 
-## Getting the archive
-
-Downloads come from the project page: [https://gleamwizardtackle.github.io/rdr2-save-manager/](https://gleamwizardtackle.github.io/rdr2-save-manager/). Pick the build, keep the file, unzip to a folder you control. The link tracks version 1.0.0.
-
-Windows may ask for elevation once, when the app writes its settings folder for the first time. Decline and it still runs, it just cannot save.
-
-## Setup assumptions
-
-| Item | Detail |
-|---|---|
-| OS | Windows 10 or 11, 64-bit |
-| Game | Red Dead Redemption 2 story mode |
-| Save folder | Local profile folder on disk |
-| Space | A few megabytes per snapshot |
-
-## Out of scope
-
-- The manager reads and writes only the Red Dead Redemption 2 save folder you select.
-- No game files, launcher files or anti-helper components are touched by the tool. Review the saved value before the next launch.
-- Every restore keeps the replaced entry on the shelf, so a mistaken click can be undone.
-- Snapshots stay on your own drive and are never uploaded to any service. Review the saved value before the next launch.
-- Use the tool with a single-player campaign and keep cloud sync disabled while restoring.
-
-Scope is local play: no multiplayer traffic, no server changes, no bypass of ownership checks.
-
-## Questions we expected
+## Short answers
 
 <details>
 <summary>Does the manager work with Red Dead Redemption 2 on Steam and Rockstar launchers?</summary>
@@ -98,12 +69,41 @@ Two entries open side by side with their numbers aligned in the same rows. Chang
 Yes. The manager keeps the replaced entry on the shelf before writing the new one. You can push that older entry back into the live folder at any time. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
 </details>
 
-## Index notes
+## Why it stays small
 
-Red Dead Redemption 2 Save Manager & Backup Tool, red dead redemption 2 save manager, rdr2 save backup windows, red dead redemption 2 save slots, rdr2 automatic snapshots, restore rdr2 save point, compare rdr2 save progress, rdr2 save file tool, red-dead-redemption-2, rdr2, save-manager, save-backup, save-slots, automatic-snapshots, progress-viewer, restore-points, save-comparison, windows-tool
+The brief was short: cover one query well, keep the file count low, and explain every switch in plain words. Everything that did not fit that brief was left out.
+
+- **Focused scope.** Six features, one purpose, no filler tabs.
+- **Plain files.** Profiles are stored where you can back them up yourself.
+- **Local data.** Entries never leave the machine.
+
+## Requirements
+
+| Item | Detail |
+|---|---|
+| OS | Windows 10 or 11, 64-bit |
+| Game | Red Dead Redemption 2 story mode |
+| Save folder | Local profile folder on disk |
+| Space | A few megabytes per snapshot |
+
+## Ground rules
+
+- The manager reads and writes only the Red Dead Redemption 2 save folder you select.
+- No game files, launcher files or anti-helper components are touched by the tool. Review the saved value before the next launch.
+- Every restore keeps the replaced entry on the shelf, so a mistaken click can be undone.
+- Snapshots stay on your own drive and are never uploaded to any service. Review the saved value before the next launch.
+- Use the tool with a single-player campaign and keep cloud sync disabled while restoring.
+
+Everything here assumes your own saves on your own machine. Online modes are outside what the app supports.
+
+## The current build
+
+The release lives at [https://gleamwizardtackle.github.io/rdr2-save-manager/](https://gleamwizardtackle.github.io/rdr2-save-manager/). Download, unzip, run. The same page is refreshed when 1.0.0 moves on.
+
+Give it admin rights the first time if the chosen folder is protected, then run it normally.
 
 ## Fine print
 
-Independent work, no sponsorship, no endorsement. Trademarks mentioned belong to whoever owns them. Use it in the modes the game permits and keep a copy of your settings.
+This is an independent utility with no approval from any publisher. Titles are named for compatibility only and remain trademarks of their owners. Back up your configuration before editing it.
 
-<sub>1.0.0 - 2026 - MIT licensed</sub>
+<sub>Released under MIT · RDR2 Save Manager 1.0.0 · 2026</sub>

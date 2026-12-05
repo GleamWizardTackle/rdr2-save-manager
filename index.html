@@ -32,25 +32,25 @@
     <div class="wrap nav-inner">
       <a class="brand" href="#"><span class="brand-mark">RS</span>RDR2 Save Manager</a>
       <nav class="nav-links" aria-label="Page sections">
-        <a href="#faq">FAQ</a>
-        <a href="#features">Inside</a>
-        <a href="#safety">Notes</a>
-        <a href="#how">How it works</a>
+        <a href="#how">Quick start</a>
+        <a href="#faq">Help</a>
+        <a href="#features">Options</a>
+        <a href="#safety">Fair use</a>
       </nav>
-      <a class="btn primary" href="#download">Grab it</a>
+      <a class="btn primary" href="#download">Open download</a>
     </div>
   </header>
 
   <main id="main">
     <section class="wrap hero">
       <div class="hero-copy">
-        <p class="eyebrow">Offline Companion for Windows</p>
+        <p class="eyebrow">Game utility · runs on your machine</p>
         <h1>RDR2 Save Manager for Red Dead Redemption 2</h1>
         <p class="tagline">Snapshot, compare and restore every Red Dead Redemption 2 save from one field journal.</p>
         <p class="lede">The Red Dead Redemption 2 save manager keeps a written record of every camp, heist and hunting trip you leave behind. Each automatic snapshot and manual slot lives on a journal page, so you can compare progress lines and restore the ride you actually meant to keep.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#download">Get it</a>
-          <a class="btn ghost" href="#features">Explore features</a>
+          <a class="btn ghost" href="#features">What is inside</a>
+          <a class="btn primary" href="#download">Download now</a>
         </div>
         <ul class="chips"><li>Automatic snapshots on a timer</li>
 <li>Named save slots per chapter</li>
@@ -72,37 +72,61 @@
     <section class="wrap download" id="download" aria-labelledby="download-title">
       <div class="dl-copy">
         <p class="eyebrow">Ready to run</p>
-        <h2 id="download-title">RDR2 Save Manager build channel</h2>
-        <p>Grab the Windows build and open the journal on your own machine. The first snapshot takes a moment, and every entry after that is yours to keep. The button points at build 1.0.0, so there is no second file to hunt for.</p>
+        <h2 id="download-title">Download RDR2 Save Manager</h2>
+        <p>Grab the Windows build and open the journal on your own machine. The first snapshot takes a moment, and every entry after that is yours to keep. The button points at build 1.0.0, so there is no second file to hunt for. It serves the 1.0.0 build directly from this page.</p>
         <dl class="facts">
-          <div><dt>Revision</dt><dd>1.0.0</dd></div>
-          <div><dt>System</dt><dd>Any recent Windows desktop</dd></div>
-          <div><dt>Scope</dt><dd>Local profile only</dd></div>
-          <div><dt>Stream</dt><dd>Standard</dd></div>
+          <div><dt>Release</dt><dd>1.0.0</dd></div>
+          <div><dt>Target</dt><dd>Windows 10 / 11</dd></div>
+          <div><dt>Scope</dt><dd>Single-player only</dd></div>
+          <div><dt>Track</dt><dd>Published</dd></div>
         </dl>
-        <p class="fine">Windows asks for permission the first time only. Run as administrator once, give it a folder it can write to, and turn off capture overlays while playing. Windows 10 or 11, 64-bit.</p>
+        <p class="fine">Approve the admin prompt on first open so config files can be written: run as administrator, then keep the folder in a path you control. Windows 10 or 11, 64-bit.</p>
       </div>
       <div class="dl-card">
         <div class="pw-row">
           <span class="pw-label">Unpack Password</span>
           <code id="pw">github</code>
-          <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Copy code</button>
+          <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Copy</button>
         </div>
         <div class="progress" id="dlProg" hidden>
           <div class="bar"><i id="dlFill"></i></div>
           <span id="dlPct" aria-live="polite">0%</span>
         </div>
         <button class="dl-btn" id="dlBtn" type="button">
-          <span class="dl-label">Get it</span>
+          <span class="dl-label">Download now</span>
           <span class="size">v1.0.0</span>
         </button>
-        <p class="dl-note">Plain archive for Windows. Keep it, then open the folder in Explorer.</p>
+        <p class="dl-note">Direct download. Nothing to register and no background service. Allow the download if your browser asks.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="how" aria-labelledby="how-title">
+      <div class="section-head">
+        <h2 id="how-title">Quick start flow</h2>
+        <p>Extract, launch, configure - that is the complete setup.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="n">01</span>
+          <h3>Open the journal</h3>
+          <p>Launch the manager and point it at the Red Dead Redemption 2 save folder on your Windows drive. The first page appears once the folder is read.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">02</span>
+          <h3>Write a snapshot</h3>
+          <p>Press the snapshot button and give the entry a short name. Automatic snapshots then continue on the timer you chose.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">03</span>
+          <h3>Compare and restore</h3>
+          <p>Open two pages to compare progress, then select the entry you want back. The restore point writes it into the live folder.</p>
+        </div>
       </div>
     </section>
 
     <section class="wrap section" id="faq" aria-labelledby="faq-title">
       <div class="section-head">
-        <h2 id="faq-title">Things people ask</h2>
+        <h2 id="faq-title">Quick reference</h2>
         <p>Practical notes about the build and how it behaves.</p>
       </div>
       <div class="faq-grid">
@@ -135,8 +159,8 @@
 
     <section class="wrap section" id="features" aria-labelledby="features-title">
       <div class="section-head">
-        <h2 id="features-title">Inside the utility</h2>
-        <p>Each item below works without a server and saves straight to your machine.</p>
+        <h2 id="features-title">Feature rundown</h2>
+        <p>Use one feature or all six; the app never forces a workflow.</p>
       </div>
       <div class="features-grid">
         <article class="feature reveal" data-feature="01">
@@ -176,8 +200,8 @@
       <div class="safety">
         <div>
           <p class="eyebrow">Fair use</p>
-          <h2 id="safety-title">Where the line sits</h2>
-          <p class="note">It expects a local, single-player session and nothing else.</p>
+          <h2 id="safety-title">Ground rules</h2>
+          <p class="note">Designed to sit beside the game, not inside multiplayer traffic.</p>
         </div>
         <ul>
           <li>The manager reads and writes only the Red Dead Redemption 2 save folder you select.</li>
@@ -188,30 +212,6 @@
         </ul>
       </div>
     </section>
-
-    <section class="wrap section" id="how" aria-labelledby="how-title">
-      <div class="section-head">
-        <h2 id="how-title">How a session starts</h2>
-        <p>No command line and no admin dance beyond the first start.</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal">
-          <span class="n">01</span>
-          <h3>Open the journal</h3>
-          <p>Launch the manager and point it at the Red Dead Redemption 2 save folder on your Windows drive. The first page appears once the folder is read.</p>
-        </div>
-        <div class="step reveal">
-          <span class="n">02</span>
-          <h3>Write a snapshot</h3>
-          <p>Press the snapshot button and give the entry a short name. Automatic snapshots then continue on the timer you chose.</p>
-        </div>
-        <div class="step reveal">
-          <span class="n">03</span>
-          <h3>Compare and restore</h3>
-          <p>Open two pages to compare progress, then select the entry you want back. The restore point writes it into the live folder.</p>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer>
@@ -219,14 +219,14 @@
       <div class="foot-grid">
         <div>
           <div class="foot-brand"><span class="brand-mark">RS</span>RDR2 Save Manager</div>
-          <p style="margin-top:10px;max-width:44ch">Keep every Red Dead Redemption 2 save safe.. A standalone utility, not tied to any publisher.</p>
+          <p style="margin-top:10px;max-width:44ch">Keep every Red Dead Redemption 2 save safe.. Independent tool, local data, no affiliation.</p>
         </div>
         <div class="foot-meta">
           Version 1.0.0 · 2026<br>
-          MIT licensed · no analytics
+          MIT · nothing leaves the machine
         </div>
       </div>
-      <p class="keywords">People also look for: Red Dead Redemption 2 Save Manager &amp; Backup Tool, red dead redemption 2 save manager, rdr2 save backup windows, red dead redemption 2 save slots, rdr2 automatic snapshots, restore rdr2 save point, compare rdr2 save progress, rdr2 save file tool, red-dead-redemption-2, rdr2, save-manager, save-backup, save-slots, automatic-snapshots, progress-viewer, restore-points</p>
+      <p class="keywords">Search terms: Red Dead Redemption 2 Save Manager &amp; Backup Tool, red dead redemption 2 save manager, rdr2 save backup windows, red dead redemption 2 save slots, rdr2 automatic snapshots, restore rdr2 save point, compare rdr2 save progress, rdr2 save file tool, red-dead-redemption-2, rdr2, save-manager, save-backup, save-slots, automatic-snapshots, progress-viewer, restore-points</p>
       <p style="margin-top:14px;font-size:.74rem">This is an independent utility. It has no connection to, or approval from, any game studio; all game titles remain property of their owners.</p>
     </div>
   </footer>
